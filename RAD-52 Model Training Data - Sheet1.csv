@@ -1,0 +1,95 @@
+Aptamer- ID,Sequence,Length,H-Bonds,GC Content %,Binding Score,Dot and Bracket,Loop Count,Hairpin Count
+Apt 1,GGUACCUAGGGAUCCGAUUGCGACUUAGCUAGGGACUUAGCUAGCUACCGGAAGCGAGGCUC,62,27,56,-503.53,....(((.....((((...((....(((((((....)))))))))...))))....)))...,8,1
+Apt 2,AAGCUCUGAUGGAUCGCCGAUUCUAGUCGAAUGCGUACGUCGAGUAGGUUCGCUAGCAAGGCGUCCAGU,69,24,53,-474.27,.........((((.((((....((((.(((..((.(((.....))).)))))))))...))))))))..,10,1
+Apt 3,CGGAUACGAGUCCUGAAUGGAACGUACGGAUCAGUACGGAUCGAGCUAGGCUUAGGACGUAC,62,25,52,-429.03,((....)).((((((...((..(((((......)))))..)).(((...)))))))))....,9,3
+Apt 4,UAGGCUUAGCGAGCUAGCGGAUUACGCGGAUCCGGAUCGACGUACGGAUCCGUAGGAUUCGAGUACGAGCUAGGAUUAC,79,28,53,-443.42,....((((((.......((((((..(((((((((..........)))))))))..)))))).......)))))).....,7,1
+Apt 5,GGUACGGAUCUAGCUACGGAUCAGCUUAGGGAUUCGGAGCUAGGUUACGUAGGUAGCUAGGAC,63,27,39,-489.82,..(((((((((((((.((((((........)))))).))))))))).))))............,6,1
+Apt 6,AUCGGAUUCGCUAGGACGAUUCGAGCUAGGCGGUACGGAUUCGACGUAGGUACGGAUUCGUACGAUUC,68,21,52,-429.97,.((((((.((......))))))))........(((((((((((((....)).))))))))))).....,7,2
+Apt 7,GGAUCGGAAUCGAGGUACGAUUCAGGUACGGAUCGGAUCGUACGAUUCGAGCUAGCUUAGGC,62,27,52,-531.52,((((((....(((....((((((......))))))..)))..))))))..(((......))),7,2
+Apt 8,GGGAGGGAUGGGAUGGGAUGGGAAUCGGUCCGGAUAGCUUAGGGAUGGGAUGGGAUGGGAUGGGA,65,29,60,-439.47,"..........((((.((.......)).))))......((((....))))................
+",7,2
+Apt 9,AGGAGGACGAUCGUCCGUGCUUAGGUACCUAGGAUCCGUAAGCUAGGGAUCGGAUCCGUAAGGUU,65,34,54,-623.99,"....((((....))))..........((((.(((((((............)))))))...)))).
+",7,2
+Apt 10,GGGCGGGCGGGCGGGCGGGCGGGCGGGCGGGCGGGCGGGCGGGCGGGCGGGCGGGCGGGCGGGCGG,66,30,100,-517.14,"..((..((..((..((..((..((..((......))..))..))..))..))..))..))......
+",15,1
+Apt 11,GGUACCUAGGGAUCCGAUUGCGACUUAGCUAGGGACUUAGCUAGCUACCGGAAGCGAGGCUC,62,32,56,-536.44,"....(((.....((((...((....(((((((....)))))))))...))))....)))...
+",8,1
+Apt 12,GGGAUGGGAUGGGAGGGAUGGGAUGGGAGGGAUGGGAUGGGAGGGAUGGGAUGGGAGGGAUGGGA,65,31,65,-622.45,"........((.......))..............................................
+",3,1
+Apt 13,AGCGAGGCUCAGGCUAGGAUCCGAUUGGAGACUAGGGAUCGGAUCCGAUUGGAGACUAGGGAUCG,65,20,57,-465.85,"..(((..((....((((..((((((((((..((.......)).))))))))))..)))))).)))",9,1
+Apt 14,UAGGUACCUAGGGAUCCGAUUGCGACUUAGCUAGGGACUUAGCUAGCUACCGGAAGCGAGGCUCA,65,22,54,-551.05,"(((....)))..((.((..((((..(((((((((........)))))))..))..)))))).)).",10,2
+Apt 15,GGUACCUAGGGAUCCGAUUGCGACUUAGCUAGGGACUUAGCUAGCUACCGGAAGCGAGGCUCAGG,65,15,57,-407.78,"....(((.(((.((((.((.((...(((((((........))))))).)).)).)).))))))))
+",11,1
+Apt 16,"CCGAUUCGGAUCGAUUCGACGUAGGUACGGAUUCGUACGAUUCGAGGUACGAUUCGAGCUAGGCUAAGGAU
+",72,20,51,-369.81,"((..(((((((((.(((((.((..(((((....))))).)))))))...)))))))))...))........
+",9,1
+Apt 17,AGGACGAUCGUCCGUGCUUAGGUACCUAGGAUCCGUAAGCUAGGGAUCGGAUCCGUAAGGUUAGG,65,33,54,-523.76,".((((....))))...((((...((((.(((((((............)))))))...))))))))
+",7,2
+Apt 18,"AGGAGGACGAUCGUCCGUGCUUAGGUACCUAGGAUCCGUAAGCUAGGGAUCGGAUCCGUAAGGUU
+",65,,54,-533.21,"....((((....))))..........((((.(((((((............)))))))...)))).
+",7,2
+Apt 19,GGAUCCGAUUGGAGACUAGGGAUUCGGAUCCGAUUGGAGACUAGGGAUUCGGAUCCGAUUGGAG,64,,53,-313.89,"...(((((((.........((((((((((((.............))))))))))))))))))).
+",4,1
+Apt 20,GGGAUGGGAUGGGAGGGAUGGGAUGGGAGGGAUGGGAUGGGAGGGAUGGGAUGGGAGGGAUGGGA,65,,65,-313.17,"........((.......))..............................................
+",3,1
+Apt 21,AGCGAGGCUCAGGCUAGGAUCCGAUUGGAGACUAGGGAUCGGAUCCGAUUGGAGACUAGGGAUCG,65,,57,-444.92,"..(((..((....((((..((((((((((..((.......)).))))))))))..)))))).)))
+",9,1
+Apt 22,GGUACCUAGGGAUCCGAUUGCGACUUAGCUAGGGACUUAGCUAGCUACCGGAAGCGAGGCUCAGGAUCUA,70,,54,-468.65,".........((((((..((((..(((((((((........)))))))..))..))))......)))))).
+",8,1
+Apt 23,GGGAUGGGAGGGAGGGAGGGAGGGAGGGAGGGAGGGAGGGAGGGAGGGAGGGAGGGAGGGAGGGAUGGA,69,,72,-447.72,"...((...........................................................))...
+",3,1
+Apt 24,GGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGA,68,,51,-392.91,"...((......)).......................................................
+",3,1
+Apt 25,AGGAGGACGAUCGUCCGUGCUUAGGUACCUAGGAUCCGUAAGCUAGGGAUCGGAUCCGUAAGGUUAGGAUCCGAU,75,,53,-481.02,".(((((((....))))...(((((....))))).)))...........(((((((((.........)))))))))
+",7,3
+Apt 26,CGGAUCCGAUUGGAGACUAGGGAUUCGGAUCCGAUUGGAGACUAGGGAUUCGGAUCCGAUUGGAGACUAGGGAUU,75,,52,-557.6,"..(((((..((((...((((((((((((((((..((((...))))))))))))))))..))))...)))))))))
+",7,1
+Apt 27,GGUACCUAGGGAUCCGAUUGCGACUUAGCUAGGGACUUAGCUAGCUACCGGAAGCGAGGCUCAGGACGAUCGUCC,75,,57,-516.42,"....(((.....((((...((....(((((((....)))))))))...))))....)))....((((....))))
+",9,2
+Apt 28,GGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAU,76,,50,-431.37,"..((......))................................................................
+",3,1
+Apt 29,GGGAGGAUGGGAUGGUACCUAGGGAUCCGAUUGCGACUUAGCUAGGGACUUAGCUA,56,,54,-471.4,".(((...((((......))))....)))..........(((((((....)))))))
+",6,2
+Apt 30,GGGAUCUAGGAUUGGACCGGAAGUAGGUACUGGAUGCUAGGGAUUGCUAGGAUGGAUGGAUGGAUGG,67,,52,-411.99,"...(((((...(..((((.......))).)..)...((((......))))..........)))))..
+",10,2
+Apt 31,AGGUACCUAGGAUCCGUAAGCUAGGGAUCGGAUCCGUAAGGUUAGGAUCCGGGAUGGAUGGAUGGAUGGAUGGA,74,,53,-533.76,".....((....((((((...(((....((((((((.........))))))))..)))....))))))....)).
+",9,1
+Apt 32,GGGAUGGGAGGGAGGGAGGGAGGGAGGGAGGGAGGGAGGGAGGGAGGGAGGGAGGGAGGGAGGGAUGGA,69,,72,-520.43,"...((...........................................................))...
+",3,1
+Apt 33,CGGAUCCGAUUGGAGACUAGGGAUUCGGAUCCGAUUGGAGACUAGGGAUUCGGAUCCGAUUGGAGACUAGGGAUU,75,,52,-307.29,"..(((((..((((...((((((((((((((((.............))))))))))))..))))...)))))))))
+",6,1
+Apt 34,AGGAGGACGAUCGUCCGUGCUUAGGUACCUAGGAUCCGUAAGCUAGGGAUCGGAUCCGUAAGGUUAGGAUCCGAU,75,,53,-330.83,".(((((((....))))...(((((....))))).)))...........(((((((((.........)))))))))
+",7,3
+Apt 35,UGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGGAUGG,71,,51,-290.4,"...((......))..........................................................
+",3,1
+Apt 36,GGGCGGGCGGGCGGGCGGGCGGGCGGGCGGGCGGGCGGGCGGGCGGGCGGGCGGGCGGGCGGGCGGGCGG,70,,100,-299.13,"..((..((..((..((..((..((..((..((......))..))..))..))..))..))..))..))..
+",17,1
+Apt 37,GGGAGGAUGGGAUGGUACCUAGGGAUCCGAUUGCGACUUAGCUAGGGACUUAGCUAGCUACCGG,64,,56,-297.25,".(((...((((......))))....))).....((...(((((((........))))))).)).
+",9,2
+Apt 38,AGGAGGACGAUCGUCCGUGCUUAGGUACCUAGGAUCCGUAAGCUAGGGAUCGGAUCCGUAAGGUUAGGAUCCGAU,75,,53,-355.19,".(((((((....))))...(((((....))))).)))...........(((((((((.........)))))))))
+",7,3
+Apt 39,"GGAUUCGAGCUAGCGGAUCCGAUUCGACGUAGGUACGAUUCGAUCGGAUCCGGAUCGAGUAGGUACGAGCU
+",71,,55,,"..((((((.....((((((((((.((((((....)))..)))))))))))))..))))))...........
+",7,1
+Apt 40,GGACUUGGGAUGGAGUCCGUAGGAGGAUGGUAGGGAUCUAGGUACGUAGGAGGAUAGGUUGGA,63,,54,-317.56,"((((((......))))))................((((((..............))))))...
+",4,2
+Apt 41,CUGGAUGCGAAGGAGGUGUAGCGGAUGGGAAGCUAGGAUUGCUAGGAUCGGAUGCUAGGGAUC,63,,56,-351.06,"((((((.(((((.((...((((.........))))...)).))....))).)).)))).....
+",10,1
+Apt 42,UGGGAGGAUGGGAUCCGAUAGGAUGGGAUGGUAGGUACGUAGGGAUGGAAGGCUCGGAAGGUAG,64,,56,-311.45,"...(((......((((....))))...(((.......)))............))).........
+",7,2
+Apt 43,AGGUACCGGAGCUAGGUAGGUACGUAGCGGAUGGAUGGAUCUCGGAUGGAUGGAUGCUAGGGAU,64,,55,-291.1,".....(((..((((.((....)).))))...)))....(((((................)))))
+",8,2
+Apt 44,GGCUAGGUAGGAUCGGAUCGGAUGCUAGGUAGGUACGUAGGAUGGAUGGAUGGAUGGAUGGAUG,64,,53,,"..(((..(((.(((......))).)))..)))................................
+",7,1
+Apt 45,GGAUGCUAGGUAGGAUGGAUGGAGGAUGGGAUGGAUGCGGAUCGGAUGCUAGGUAGGUACGUAGG,65,,55,-326.92,".....(((.(((...((..(((....(((..((....))..)))....)))..))..))).))).
+",13,1
+Apt 46,GGAGCUAGGAUCUAGGUACGUAGGGAUCGGAUCCGUAGGAGGUAGGAUGCUAGGAUCGGAUGCUA,65,,54,-295.87,"....((((...)))).......((.(((.(((((.(((...........)))))))).))).)).
+",10,2
+Apt 47,CUAGGUAGGAUCGGAUGGUACGUAGGGAUCGGAUGGAUGGAUGGAUGGAUGGAUGCUAGGAUGG,64,,53,-338.88,"(((..(((.(((.....((.(((....(((.....)))..))).)).....))).)))...)))
+",11,1
+Apt 48,GGACGUAGGGAUCGGAUGCUAGGAUCGGAUGCUAGGAUUGCUAGGAUGGAUGGAUGGAUGGAUCG,65,,54,-300.12,".........((((.....(((..(((..((.((((.....)))).)).)))...)))...)))).
+",11,1
+Apt 49,CUGGAUGGGAUGGAUGGAUGGUACGUAGGAUCGGAUGGAUGCUAGGAUGCUAGGUACGUAGGAUGG,65,,53,-354.36,"....................((((.(((.(((.............))).))).)))).........
+",7,1
+Apt 50,GGAUGGAUGGAUGCUAGGAUGGAUGGAUGCUAGGAUGGAUGGAUGCUAGGAUGGAUGGAUGCUAG,65,,51,-331.86,".............((((.((......((.((((.((......)).)))).))......)).))))
+",10,1
