@@ -2,88 +2,51 @@
 
 ### In Silico Modeling of DNA Aptamers Targeting RAD52 for Glioblastoma Therapy
 
-## Project Overview
+**Researcher:** Aditi Tirumala
 
-AptaSuite is an independent computational research project investigating the potential of DNA aptamers targeting RAD52, a DNA repair protein, for glioblastoma therapy.
+## Overview
 
-The project explores whether sequence-based and structural characteristics of DNA aptamers can be used to predict molecular docking scores through machine learning and computational modeling.
+AptaSuite is a computational research project investigating whether sequence-based and structural characteristics of DNA aptamers can predict molecular docking scores against RAD52, a protein involved in DNA repair.
 
 ## Research Objectives
 
-- Analyze the sequence and structural properties of DNA aptamers.
-- Investigate correlations between molecular features and docking scores.
-- Develop and evaluate machine learning models for docking score prediction.
-- Explore limitations related to dataset size, feature selection, and model generalizability.
+- Investigate relationships between aptamer characteristics and predicted binding affinity.
+- Evaluate machine learning approaches to computational aptamer screening.
+- Identify limitations of predictive modeling with small biological datasets.
 
-## Technologies and Tools
+## Methodology
 
-| Tool | Purpose |
-|---|---|
-| Python | Data processing and computational analysis |
-| Google Colab | Notebook development |
-| scikit-learn | Machine learning |
-| RNAfold | Secondary structure prediction |
-| UNAfold | Nucleic acid structure analysis |
-| HDOCK | Molecular docking |
-| UCSF ChimeraX | Molecular visualization |
+1. DNA aptamer sequence collection and preprocessing.
+2. Secondary structure prediction using RNAfold and UNAfold.
+3. Molecular docking using HDOCK.
+4. Feature extraction, including GC content, sequence length, hydrogen bonding, and stem-loop characteristics.
+5. Regression and Random Forest modeling.
+6. Correlation analysis and model evaluation.
 
-## Computational Methodology
+## Technologies
 
-### 1. Feature Extraction
+- Python
+- pandas and NumPy
+- scikit-learn
+- Matplotlib
+- Jupyter Notebook
+- RNAfold and UNAfold
+- HDOCK
+- UCSF Chimera
 
-The molecular features analyzed include:
+## Results and Limitations
 
-- Sequence length
-- GC content
-- Hydrogen bond counts
-- Paired and unpaired nucleotide counts
-- Stem-loop characteristics
-- Longest stem length
+The analysis identified relationships between structural features and molecular docking scores, particularly hydrogen bonding. However, the predictive models demonstrated limited performance, highlighting challenges associated with small datasets, feature selection, and model generalizability.
 
-### 2. Exploratory Data Analysis
-
-Correlation analysis and data visualization were used to investigate relationships between molecular characteristics and docking scores.
-
-### 3. Machine Learning
-
-Regression and Random Forest models were implemented to investigate whether molecular features could predict docking scores.
-
-### 4. Model Evaluation
-
-Predictive performance was evaluated using the coefficient of determination (R²). Alternative algorithms and feature combinations were explored to investigate model limitations.
-
-## Research Findings and Limitations
-
-The analysis identified relationships between certain molecular features and docking scores, particularly hydrogen bond counts.
-
-However, the limited dataset size and complexity of molecular interactions presented challenges for predictive modeling. These findings highlight the importance of feature selection, dataset quality, and model generalizability in computational biology.
-
-The results are computational predictions and do not establish experimentally validated binding affinity or therapeutic efficacy.
-
-## Running the Project
-
-The computational analysis was developed using Google Colab and Python.
-
-The original research notebook will be available in this repository. Open it using Google Colab or Jupyter Notebook and follow the documented analysis workflow.
+Docking scores are computational estimates and do not establish experimentally validated binding affinity or therapeutic efficacy.
 
 ## Publication and Recognition
 
-- Published in the International Journal of Science and Innovation, August 2026.
-- Best Research Award, 2026.
-- Accepted for presentation at the Sigma Xi Student Research Showcase.
-
-**Publication DOI:**  
-https://doi.org/10.63713/d2w81648
+- Published in the International Journal of Science and Innovation, August 26, 2026.
+- DOI: https://doi.org/10.63713/d2w81648
+- Best Research Award 2026.
+- Presented at the Sigma Xi Student Research Showcase.
 
 ## Future Directions
 
-- Expand the aptamer dataset.
-- Explore additional molecular descriptors.
-- Investigate alternative machine learning architectures.
-- Improve predictive performance and model validation.
-
-## Author
-
-Aditi Tirumala
-
-Independent computational research in machine learning, bioinformatics, and molecular modeling.
+Future work includes expanding the dataset, improving molecular feature representation, evaluating alternative machine learning methods, and investigating experimental validation.
